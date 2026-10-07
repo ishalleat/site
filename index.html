@@ -1,0 +1,1017 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toko Serba Ada | MARKETPLACE HALLA</title>
+  <meta name="description" content="hallaTheStore (hTS) menghadirkan produk pilihan berkualitas tinggi dengan kemudahan berbelanja resmi di Shopee & Tokopedia. Ringan, cepat, dan responsif.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========================================================================
+       BACKGROUND KHUSUS DARK MODE:
+       Bulan Purnama Bersinar & Burung Hantu di Atas Pohon (Artistic SVG Scene)
+       ======================================================================== -->
+  <div class="night-sky-background" aria-hidden="true">
+    <svg viewBox="0 0 1440 900" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <!-- Night Sky Deep Radial Gradient -->
+        <radialGradient id="skyGrad" cx="70%" cy="28%" r="85%" fx="70%" fy="28%">
+          <stop offset="0%" stop-color="#141c33" />
+          <stop offset="45%" stop-color="#0a1020" />
+          <stop offset="100%" stop-color="#05070d" />
+        </radialGradient>
+
+        <!-- Moon Glow Halos -->
+        <radialGradient id="moonAura" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9" />
+          <stop offset="30%" stop-color="#e0e7ff" stop-opacity="0.6" />
+          <stop offset="60%" stop-color="#93c5fd" stop-opacity="0.25" />
+          <stop offset="100%" stop-color="#60a5fa" stop-opacity="0" />
+        </radialGradient>
+
+        <!-- Moon Texture Gradient -->
+        <radialGradient id="lunarBody" cx="42%" cy="38%" r="58%">
+          <stop offset="0%" stop-color="#ffffff" />
+          <stop offset="55%" stop-color="#f1f5f9" />
+          <stop offset="85%" stop-color="#cbd5e1" />
+          <stop offset="100%" stop-color="#94a3b8" />
+        </radialGradient>
+
+        <!-- Owl Eye Luminous Amber -->
+        <radialGradient id="owlEyeGlow" cx="45%" cy="40%" r="55%">
+          <stop offset="0%" stop-color="#fef08a" />
+          <stop offset="45%" stop-color="#f59e0b" />
+          <stop offset="100%" stop-color="#b45309" />
+        </radialGradient>
+
+        <!-- Filter for soft blur on halo & starlight -->
+        <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+          <feGaussianBlur stdDeviation="14" result="blur" />
+          <feComposite in="SourceGraphic" in2="blur" operator="over" />
+        </filter>
+      </defs>
+
+      <!-- Background Celestial Canvas -->
+      <rect width="1440" height="900" fill="url(#skyGrad)" />
+
+      <!-- Sparkling Stars / Constellations -->
+      <g opacity="0.8">
+        <circle cx="120" cy="110" r="1.8" fill="#ffffff" class="star-1" />
+        <circle cx="280" cy="80" r="2.2" fill="#bfdbfe" class="star-2" />
+        <circle cx="450" cy="160" r="1.4" fill="#ffffff" class="star-3" />
+        <circle cx="190" cy="240" r="2" fill="#fef08a" class="star-4" />
+        <circle cx="340" cy="310" r="1.5" fill="#ffffff" class="star-1" />
+        <circle cx="580" cy="120" r="2" fill="#bfdbfe" class="star-2" />
+        <circle cx="920" cy="90" r="1.8" fill="#ffffff" class="star-3" />
+        <circle cx="1120" cy="140" r="2.5" fill="#ffffff" class="star-1" />
+        <circle cx="1280" cy="220" r="1.6" fill="#bfdbfe" class="star-4" />
+        <circle cx="1380" cy="95" r="2" fill="#ffffff" class="star-2" />
+        <circle cx="80" cy="420" r="1.5" fill="#ffffff" class="star-3" />
+        <circle cx="240" cy="510" r="2" fill="#bfdbfe" class="star-1" />
+        <circle cx="510" cy="460" r="1.6" fill="#ffffff" class="star-4" />
+      </g>
+
+      <!-- Atmospheric Lunar Mist -->
+      <path d="M 600,180 Q 850,220 1150,170 Q 1300,150 1440,210 L 1440,320 Q 1100,280 800,340 Z" fill="#3b82f6" opacity="0.04" filter="url(#softGlow)" />
+
+      <!-- BULAN PURNAMA YANG BERSINAR (Radiant Glowing Full Moon) -->
+      <!-- Radiant Outer Halos -->
+      <circle cx="960" cy="260" r="260" fill="url(#moonAura)" opacity="0.45" />
+      <circle cx="960" cy="260" r="180" fill="url(#moonAura)" opacity="0.75" />
+      <circle cx="960" cy="260" r="130" fill="url(#moonAura)" opacity="0.9" />
+
+      <!-- Moon Orb with Craters -->
+      <g class="moon-element">
+        <circle cx="960" cy="260" r="92" fill="url(#lunarBody)" />
+        <!-- Delicate Craters & Maria -->
+        <circle cx="930" cy="235" r="16" fill="#94a3b8" opacity="0.28" />
+        <circle cx="985" cy="225" r="22" fill="#94a3b8" opacity="0.22" />
+        <circle cx="950" cy="285" r="28" fill="#94a3b8" opacity="0.25" />
+        <circle cx="1010" cy="280" r="14" fill="#94a3b8" opacity="0.20" />
+        <circle cx="915" cy="270" r="11" fill="#94a3b8" opacity="0.30" />
+        <circle cx="975" cy="305" r="10" fill="#94a3b8" opacity="0.22" />
+      </g>
+
+      <!-- DAHAN POHON SILUET & RANTING (Majestic Tree Branch) -->
+      <g fill="#070b12" stroke="#070b12">
+        <!-- Main Trunk & Heavy Branch stretching across the Moon -->
+        <path d="M 1440,380 C 1320,380 1200,410 1060,420 C 940,430 830,445 740,430 C 660,415 600,430 520,440 C 460,450 400,455 350,470 L 340,490 C 420,480 480,470 540,465 C 620,455 690,445 750,455 C 840,470 950,455 1070,445 C 1210,430 1330,410 1440,415 Z" />
+        
+        <!-- Secondary Upper Branch reaching towards the Moon -->
+        <path d="M 1160,415 C 1120,360 1070,320 990,300 L 985,310 C 1055,328 1105,365 1140,420 Z" />
+        <path d="M 1020,310 C 980,285 930,280 870,285 L 872,295 C 925,290 970,295 1005,318 Z" />
+        
+        <!-- Lower Branch Tendril -->
+        <path d="M 920,445 C 880,480 840,510 780,525 L 785,535 C 850,518 895,485 935,448 Z" />
+        <path d="M 740,435 C 700,390 660,370 610,365 L 608,375 C 652,380 690,398 725,440 Z" />
+        <path d="M 570,435 C 530,400 480,390 420,395 L 422,405 C 475,400 520,410 555,440 Z" />
+
+        <!-- Silhouetted Leaves and Pine Needles on the Branches -->
+        <path d="M 865,282 C 850,270 835,278 845,290 C 830,288 825,302 840,306 Z" />
+        <path d="M 980,300 C 960,290 950,305 968,312 C 955,315 962,328 978,322 Z" />
+        <path d="M 605,365 C 590,350 575,362 588,372 C 572,374 576,390 592,384 Z" />
+        <path d="M 775,528 C 760,535 758,550 772,552 C 765,562 780,568 788,556 Z" />
+        <path d="M 418,394 C 400,385 395,400 408,408 C 395,412 402,425 416,420 Z" />
+      </g>
+
+      <!-- BURUNG HANTU DI ATAS POHON (Owl Perched on Branch with Glowing Amber Eyes) -->
+      <!-- Perched comfortably at (x: 820, y: 340-440) right in front of the branch, illuminated by the moon -->
+      <g id="owlFigure">
+        <!-- Owl Body & Wings Silhouette -->
+        <!-- Tail feathers extending below branch -->
+        <path d="M 808,442 L 814,485 L 826,488 L 832,442 Z" fill="#04060a" />
+        
+        <!-- Main Torso & Plump Silhouette -->
+        <path d="M 785,415 C 780,370 792,345 820,340 C 848,345 860,370 855,415 C 852,438 842,446 820,446 C 798,446 788,438 785,415 Z" fill="#050811" />
+        
+        <!-- Folded Wing Feathers Shading -->
+        <path d="M 788,375 C 785,405 792,430 802,440 C 795,430 790,405 792,375 Z" fill="#0c1220" opacity="0.6" />
+        <path d="M 852,375 C 855,405 848,430 838,440 C 845,430 850,405 848,375 Z" fill="#0c1220" opacity="0.6" />
+
+        <!-- Owl Talons Clasping the Wood Branch -->
+        <path d="M 802,440 C 802,447 808,449 812,447 C 812,442 805,438 802,440 Z" fill="#e2e8f0" opacity="0.8" />
+        <path d="M 828,440 C 828,447 834,449 838,447 C 838,442 831,438 828,440 Z" fill="#e2e8f0" opacity="0.8" />
+
+        <!-- Owl Head with Horned Ear Tufts (Bulu Telinga Khas Burung Hantu) -->
+        <g class="owl-head">
+          <!-- Head Base & Ear Tufts -->
+          <path d="M 792,352 C 786,332 780,312 790,305 C 798,320 806,330 820,332 C 834,330 842,320 850,305 C 860,312 854,332 848,352 C 846,366 836,375 820,375 C 804,375 794,366 792,352 Z" fill="#060913" />
+
+          <!-- Facial Disc Mask (Heart/Oval shaped Owl Face) -->
+          <path d="M 796,350 C 795,338 805,332 818,336 C 810,345 808,358 816,364 C 806,362 797,358 796,350 Z" fill="#0f172a" opacity="0.8" />
+          <path d="M 844,350 C 845,338 835,332 822,336 C 830,345 832,358 824,364 C 834,362 843,358 844,350 Z" fill="#0f172a" opacity="0.8" />
+
+          <!-- Hooked Beak -->
+          <polygon points="817,350 823,350 820,362" fill="#d97706" />
+
+          <!-- Glowing Amber Eyes with Luminous Gaze (Bersinar di Malam Hari) -->
+          <!-- Left Eye -->
+          <circle cx="810" cy="344" r="7" fill="#020617" />
+          <circle cx="810" cy="344" r="5.5" fill="url(#owlEyeGlow)" />
+          <circle cx="810" cy="344" r="2.5" fill="#020617" />
+          <circle cx="808.5" cy="342.5" r="1.2" fill="#ffffff" />
+          <!-- Eyelid for Blink Animation -->
+          <path d="M 803,344 Q 810,338 817,344 Q 810,338 803,344 Z" fill="#060913" class="owl-eye-lid" />
+
+          <!-- Right Eye -->
+          <circle cx="830" cy="344" r="7" fill="#020617" />
+          <circle cx="830" cy="344" r="5.5" fill="url(#owlEyeGlow)" />
+          <circle cx="830" cy="344" r="2.5" fill="#020617" />
+          <circle cx="828.5" cy="342.5" r="1.2" fill="#ffffff" />
+          <!-- Eyelid for Blink Animation -->
+          <path d="M 823,344 Q 830,338 837,344 Q 830,338 823,344 Z" fill="#060913" class="owl-eye-lid" />
+        </g>
+      </g>
+    </svg>
+  </div>
+
+  <!-- Ambient light in daytime -->
+  <div class="day-ambient" aria-hidden="true"></div>
+
+  <!-- ========================================================================
+       LEFT DRAWER NAVBAR (Slide-In dari Kiri Ketika Diklik)
+       ======================================================================== -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+
+  <aside class="drawer-sidebar" id="leftNavbarDrawer" aria-label="Menu Navigasi Utama">
+    <div class="drawer-header">
+      <div class="brand-link">
+        <div class="hts-logo-badge">hTS</div>
+        <div class="brand-title-group">
+          <span class="brand-name">hallaTheStore</span>
+          <span class="brand-tagline">BELANJA SESERU INI</span>
+        </div>
+      </div>
+      <button class="drawer-close-btn close-drawer-btn" aria-label="Tutup Menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div class="drawer-body">
+      <!-- Section 1: Halaman & Navigasi -->
+      <div>
+        <div class="drawer-section-title">Menu Utama</div>
+        <ul class="drawer-menu-list">
+          <li class="drawer-menu-item">
+            <a href="index.html" class="active-link">
+              <svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                <polyline points="9 22 9 12 15 12 15 22"></polyline>
+              </svg>
+              <span>Beranda Utama</span>
+            </a>
+          </li>
+          <li class="drawer-menu-item">
+            <a href="#marketplace">
+              <svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="9" cy="21" r="1"></circle>
+                <circle cx="20" cy="21" r="1"></circle>
+                <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+              </svg>
+              <span>Marketplace Resmi</span>
+            </a>
+          </li>
+          <li class="drawer-menu-item">
+            <a href="#featured">
+              <svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+              </svg>
+              <span>Produk Unggulan</span>
+            </a>
+          </li>
+          <li class="drawer-menu-item">
+            <a href="#keunggulan">
+              <svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+              <span>Keunggulan hTS</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Section 2: Tombol Khusus (Download & Halaman Rincian Produk) -->
+      <div class="drawer-action-box">
+        <div class="drawer-section-title" style="margin-bottom: 0.2rem;">Akses Spesial</div>
+        
+        <!-- Tombol ke Halaman Baru Rincian Produk (Sesuai Permintaan User) -->
+        <a href="produk.html" class="btn-page-product">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+            <line x1="8" y1="21" x2="16" y2="21"></line>
+            <line x1="12" y1="17" x2="12" y2="21"></line>
+          </svg>
+          <span>Halaman Rincian Produk</span>
+        </a>
+
+        <!-- Tombol Download File (Sesuai Permintaan User) -->
+        <button type="button" class="btn-download-catalog trigger-download-catalog">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          <span>Download Katalog Produk</span>
+        </button>
+      </div>
+
+      <!-- Section 3: Link Marketplace Resmi (Shopee & Tokopedia) -->
+      <div>
+        <div class="drawer-section-title">Marketplace Resmi Kami</div>
+        <div class="drawer-marketplaces">
+          <!-- Shopee Link Badge -->
+          <a href="https://shopee.co.id/shop/986246400" target="_blank" rel="noopener noreferrer" class="marketplace-link-badge shopee">
+            <div class="mp-brand-info">
+              <!-- Official Shopee Icon -->
+              <svg class="mp-logo-icon" viewBox="0 0 32 32" fill="none">
+                <path d="M8 9.5C8 5.358 11.358 2 15.5 2H16.5C20.642 2 24 5.358 24 9.5V10H27.5C28.328 10 29 10.672 29 11.5L27 28.5C27 29.328 26.328 30 25.5 30H6.5C5.672 30 5 29.328 5 28.5L3 11.5C3 10.672 3.672 10 4.5 10H8V9.5Z" fill="#EE4D2D"/>
+                <path d="M10.5 9.5C10.5 6.739 12.739 4.5 15.5 4.5H16.5C19.261 4.5 21.5 6.739 21.5 9.5V10H10.5V9.5Z" fill="white"/>
+                <path d="M10.5 10H21.5V12C21.5 12.828 20.828 13.5 20 13.5C19.172 13.5 18.5 12.828 18.5 12V11H13.5V12C13.5 12.828 12.828 13.5 12 13.5C11.172 13.5 10.5 12.828 10.5 12V10Z" fill="#EE4D2D"/>
+                <path d="M18.8 17.2C18.4 16.5 17.5 16.1 16.4 15.9C15.1 15.6 14.5 15.4 14.5 14.8C14.5 14.3 15 13.9 15.8 13.9C16.6 13.9 17.2 14.3 17.4 14.9L19.2 14.1C18.8 13 17.6 12.1 16 12.1C14.1 12.1 12.5 13.2 12.5 15C12.5 16.5 13.7 17.2 15.2 17.6C16.6 17.9 17.3 18.2 17.3 18.9C17.3 19.5 16.6 20 15.7 20C14.7 20 13.9 19.4 13.6 18.6L11.8 19.3C12.3 20.7 13.8 21.8 15.8 21.8C17.9 21.8 19.5 20.6 19.5 18.7C19.5 18.1 19.2 17.6 18.8 17.2Z" fill="white"/>
+              </svg>
+              <span>Shopee Store</span>
+            </div>
+            <span class="mp-badge-tag">Star+</span>
+          </a>
+
+          <!-- Tokopedia Link Badge -->
+          <a href="https://www.tokopedia.com" target="_blank" rel="noopener noreferrer" class="marketplace-link-badge tokopedia">
+            <div class="mp-brand-info">
+              <!-- Official Tokopedia Icon -->
+              <svg class="mp-logo-icon" viewBox="0 0 32 32" fill="none">
+                <rect width="32" height="32" rx="7" fill="#03AC0E"/>
+                <path d="M16 6C12.13 6 9 9.13 9 13V14H6.5C5.67 14 5 14.67 5 15.5L7 27.5C7 28.33 7.67 29 8.5 29H23.5C24.33 29 25 28.33 25 27.5L27 15.5C27 14.67 26.33 14 25.5 14H23V13C23 9.13 19.87 6 16 6ZM16 8C18.76 8 21 10.24 21 13V14H11V13C11 10.24 13.24 8 16 8ZM12 17C13.1 17 14 17.9 14 19C14 20.1 13.1 21 12 21C10.9 21 10 20.1 10 19C10 17.9 10.9 17 12 17ZM20 17C21.1 17 22 17.9 22 19C22 20.1 21.1 21 20 21C18.9 21 18 20.1 18 19C18 17.9 18.9 17 20 17Z" fill="white"/>
+                <circle cx="12" cy="19" r="1.5" fill="#03AC0E"/>
+                <circle cx="20" cy="19" r="1.5" fill="#03AC0E"/>
+              </svg>
+              <span>Tokopedia Store</span>
+            </div>
+            <span class="mp-badge-tag">Official</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="drawer-footer">
+      <div class="drawer-theme-control">
+        <span>Mode Tampilan:</span>
+        <button class="theme-toggle-btn" aria-label="Toggle Theme">
+          <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <span class="theme-btn-text">Tema</span>
+        </button>
+      </div>
+      <div>Otomatis Dark Mode: <strong>18:00 - 06:00</strong></div>
+    </div>
+  </aside>
+
+  <!-- ========================================================================
+       TOP HEADER (Header Utama dengan Hamburger, Logo hTS, & Switch Theme)
+       ======================================================================== -->
+  <header class="top-header">
+    <div class="top-header-inner">
+      <div class="header-left">
+        <!-- Tombol Navbar di Sebelah Kiri (Bisa Keluar Ketika Diklik) -->
+        <button class="menu-toggle-btn open-drawer-btn" aria-label="Buka Menu Navigasi Samping">
+          <div class="hamburger-icon">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <span style="font-size: 0.88rem; font-weight: 600;">Menu</span>
+        </button>
+
+        <!-- Logo hTS Simpel tapi Menarik -->
+        <a href="index.html" class="brand-link">
+          <div class="hts-logo-badge" title="hallaTheStore">hTS</div>
+          <div class="brand-title-group">
+            <span class="brand-name">hallaTheStore</span>
+            <span class="brand-tagline">Pesan Melalui WA</span>
+          </div>
+        </a>
+      </div>
+
+      <!-- Navigasi Cepat Desktop -->
+      <div class="header-right">
+        <nav class="desktop-nav-links" aria-label="Desktop Navigation">
+          <a href="index.html" class="nav-anchor active">Beranda</a>
+          <a href="produk.html" class="nav-anchor">Rincian Produk</a>
+          <a href="#marketplace" class="nav-anchor">Marketplace</a>
+          <a href="#keunggulan" class="nav-anchor">Tentang Kami</a>
+        </nav>
+
+        <!-- Tombol Switch Dark Mode (Otomatis 6pm-6am + Switch Manual) -->
+        <div class="theme-switch-capsule">
+          <button class="theme-toggle-btn" aria-label="Switch Mode Gelap / Terang">
+            <div class="theme-mode-indicator">
+              <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="5"></circle>
+                <line x1="12" y1="1" x2="12" y2="3"></line>
+                <line x1="12" y1="21" x2="12" y2="23"></line>
+                <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                <line x1="1" y1="12" x2="3" y2="12"></line>
+                <line x1="21" y1="12" x2="23" y2="12"></line>
+                <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+              </svg>
+              <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+              </svg>
+              <span class="theme-btn-text">Dark Mode</span>
+            </div>
+            <span class="time-auto-badge">Auto 18-06</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================================
+       KONTEN UTAMA (Content Wrapper)
+       ======================================================================== -->
+  <main class="content-wrapper">
+
+    <!-- HERO SECTION (Header Hero Bertuliskan "hallaTheStore") -->
+    <section class="hero-section" id="hero">
+      <div class="hero-container">
+        
+        <div class="hero-content">
+          <div class="hero-badge-pill">
+            <span class="pulse-dot"></span>
+            <span>Koleksi Eksklusif Terbaru 2026</span>
+          </div>
+
+          <!-- Hero Headline Utama Bertuliskan "hallaTheStore" Sesuai Request -->
+          <h1 class="hero-title">
+            Selamat Datang di <br>
+            <span class="hero-brand-highlight">hallaTheStore</span>
+          </h1>
+
+          <p class="hero-description">
+            Entahlah niatnya buat web untuk jualan, tapi toko aja belum ada. Trus apa yang mau di jual?
+             Yang penting ada linknya dulu lah ya. Productnya belum ada, tokonya belum ada, apalagi jodohnya.
+             Web preview masih | Coming Soon....
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="produk.html" class="btn-primary">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="9" cy="21" r="1"></circle>
+                <circle cx="20" cy="21" r="1"></circle>
+                <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+              </svg>
+              <span>Jelajahi Rincian Produk</span>
+            </a>
+
+            <button type="button" class="btn-secondary trigger-download-catalog">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download Katalog PDF</span>
+            </button>
+          </div>
+
+          <div class="hero-trust-row">
+            <div class="trust-item">
+              <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M20 6L9 17l-5-5"></path>
+              </svg>
+              <span>100% Produk Original</span>
+            </div>
+            <div class="trust-item">
+              <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M20 6L9 17l-5-5"></path>
+              </svg>
+              <span>Garansi 1 Tahun</span>
+            </div>
+            <div class="trust-item">
+              <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M20 6L9 17l-5-5"></path>
+              </svg>
+              <span>Pengiriman Super Cepat</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Showcase Card -->
+        <div class="hero-showcase">
+          <div class="showcase-card">
+            <div class="showcase-header">
+              <span class="badge-featured">⭐ Best Seller Minggu Ini</span>
+              <span style="font-size: 0.82rem; color: var(--text-muted); font-weight: 600;">Stok Terbatas</span>
+            </div>
+
+            <div class="showcase-preview-box">
+              <!-- Stylized Product Illustration -->
+              <svg class="showcase-illustration-svg" viewBox="0 0 240 180" fill="none">
+                <rect x="40" y="30" width="160" height="120" rx="16" fill="url(#heroCardGrad)" stroke="rgba(255,255,255,0.4)" stroke-width="2"/>
+                <defs>
+                  <linearGradient id="heroCardGrad" x1="40" y1="30" x2="200" y2="150" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#6366f1" stop-opacity="0.85"/>
+                    <stop offset="1" stop-color="#4f46e5" stop-opacity="0.95"/>
+                  </linearGradient>
+                </defs>
+                <!-- Backpack Vector Graphic -->
+                <path d="M80 60 C80 45 100 40 120 40 C140 40 160 45 160 60 L165 130 C165 138 158 144 150 144 L90 144 C82 144 75 138 75 130 Z" fill="#ffffff" opacity="0.92"/>
+                <path d="M92 78 H148 V105 H92 Z" rx="4" fill="#4f46e5" opacity="0.25"/>
+                <line x1="120" y1="83" x2="120" y2="100" stroke="#4f46e5" stroke-width="2.5" stroke-linecap="round"/>
+                <circle cx="120" cy="55" r="5" fill="#f59e0b"/>
+              </svg>
+              <div class="showcase-floating-tag">
+                <span>🛡️ Anti-Air Waterproof</span>
+              </div>
+            </div>
+
+            <div class="showcase-details">
+              <h3 class="showcase-title">hTS Urban Stealth Backpack Pro</h3>
+              <p style="font-size: 0.88rem; color: var(--text-muted);">
+                Bahan Cordura 1000D, kompartemen laptop 15.6", port charger USB eksternal, dan resleting anti-maling.
+              </p>
+              <div class="showcase-price-row">
+                <span class="current-price">Rp 279.000</span>
+                <span class="discount-price">Rp 389.000</span>
+                <span class="save-percent">HEMAT 28%</span>
+              </div>
+
+              <div class="showcase-mp-buttons">
+                <a href="https://shopee.co.id/shop/986246400" target="_blank" rel="noopener noreferrer" class="btn-mp-visit btn-shopee-visit" style="padding: 0.65rem 1rem; font-size: 0.85rem;">
+                  <span>Shopee</span>
+                </a>
+                <a href="https://www.tokopedia.com" target="_blank" rel="noopener noreferrer" class="btn-mp-visit btn-tokopedia-visit" style="padding: 0.65rem 1rem; font-size: 0.85rem;">
+                  <span>Tokopedia</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         SECTION: MARKETPLACE RESMI (Shopee & Tokopedia dengan Logo Web Aslinya)
+         ======================================================================== -->
+    <section class="marketplace-section" id="marketplace">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">Jalur Pembelian Resmi</span>
+          <h2 class="section-title">Belanja Aman di Marketplace Resmi Kami</h2>
+          <p class="section-subtitle">
+            Dapatkan diskon ongkir, perlindungan pembeli 100%, voucher cashback, dan kemudahan pembayaran melalui toko resmi hallaTheStore di Shopee & Tokopedia.
+          </p>
+        </div>
+
+        <div class="marketplace-cards-grid">
+          
+          <!-- SHOPEE OFFICIAL CARD -->
+          <div class="mp-card shopee-card">
+            <div>
+              <div class="mp-card-top">
+                <div class="mp-logo-wrap">
+                  <!-- LOGO SHOPEE ASLI SEPERTI WEB RESMI -->
+                  <div class="mp-official-logo">
+                    <svg width="34" height="34" viewBox="0 0 32 32" fill="none">
+                      <path d="M8 9.5C8 5.358 11.358 2 15.5 2H16.5C20.642 2 24 5.358 24 9.5V10H27.5C28.328 10 29 10.672 29 11.5L27 28.5C27 29.328 26.328 30 25.5 30H6.5C5.672 30 5 29.328 5 28.5L3 11.5C3 10.672 3.672 10 4.5 10H8V9.5Z" fill="#EE4D2D"/>
+                      <path d="M10.5 9.5C10.5 6.739 12.739 4.5 15.5 4.5H16.5C19.261 4.5 21.5 6.739 21.5 9.5V10H10.5V9.5Z" fill="white"/>
+                      <path d="M10.5 10H21.5V12C21.5 12.828 20.828 13.5 20 13.5C19.172 13.5 18.5 12.828 18.5 12V11H13.5V12C13.5 12.828 12.828 13.5 12 13.5C11.172 13.5 10.5 12.828 10.5 12V10Z" fill="#EE4D2D"/>
+                      <path d="M18.8 17.2C18.4 16.5 17.5 16.1 16.4 15.9C15.1 15.6 14.5 15.4 14.5 14.8C14.5 14.3 15 13.9 15.8 13.9C16.6 13.9 17.2 14.3 17.4 14.9L19.2 14.1C18.8 13 17.6 12.1 16 12.1C14.1 12.1 12.5 13.2 12.5 15C12.5 16.5 13.7 17.2 15.2 17.6C16.6 17.9 17.3 18.2 17.3 18.9C17.3 19.5 16.6 20 15.7 20C14.7 20 13.9 19.4 13.6 18.6L11.8 19.3C12.3 20.7 13.8 21.8 15.8 21.8C17.9 21.8 19.5 20.6 19.5 18.7C19.5 18.1 19.2 17.6 18.8 17.2Z" fill="white"/>
+                    </svg>
+                  </div>
+                  <div class="mp-title-text">
+                    <h3>Shopee Official Store</h3>
+                    <span>hallaTheStore Official • Star+ Seller</span>
+                  </div>
+                </div>
+              </div>
+
+              <p style="font-size: 0.92rem; color: var(--text-muted); line-height: 1.6;">
+                Kunjungi official storefront kami di Shopee untuk promo Flash Sale eksklusif, Shopee Live diskon 50%, voucher Gratis Ongkir Xtra, serta pengiriman instan SPX.
+              </p>
+
+              <div class="mp-card-perks">
+                <div class="perk-item">
+                  <svg class="perk-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  <span>Gratis Ongkir Xtra s/d Rp 50.000</span>
+                </div>
+                <div class="perk-item">
+                  <svg class="perk-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  <span>Shopee Garansi Tepat Waktu</span>
+                </div>
+                <div class="perk-item">
+                  <svg class="perk-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  <span>Cashback Koin Shopee Setiap Hari</span>
+                </div>
+              </div>
+            </div>
+
+            <a href="https://shopee.co.id/shop/986246400" target="_blank" rel="noopener noreferrer" class="btn-mp-visit btn-shopee-visit">
+              <span>Buka Toko di Shopee</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </a>
+          </div>
+
+          <!-- TOKOPEDIA OFFICIAL CARD -->
+          <div class="mp-card tokopedia-card">
+            <div>
+              <div class="mp-card-top">
+                <div class="mp-logo-wrap">
+                  <!-- LOGO TOKOPEDIA ASLI SEPERTI WEB RESMI -->
+                  <div class="mp-official-logo">
+                    <svg width="34" height="34" viewBox="0 0 32 32" fill="none">
+                      <rect width="32" height="32" rx="7" fill="#03AC0E"/>
+                      <path d="M16 6C12.13 6 9 9.13 9 13V14H6.5C5.67 14 5 14.67 5 15.5L7 27.5C7 28.33 7.67 29 8.5 29H23.5C24.33 29 25 28.33 25 27.5L27 15.5C27 14.67 26.33 14 25.5 14H23V13C23 9.13 19.87 6 16 6ZM16 8C18.76 8 21 10.24 21 13V14H11V13C11 10.24 13.24 8 16 8ZM12 17C13.1 17 14 17.9 14 19C14 20.1 13.1 21 12 21C10.9 21 10 20.1 10 19C10 17.9 10.9 17 12 17ZM20 17C21.1 17 22 17.9 22 19C22 20.1 21.1 21 20 21C18.9 21 18 20.1 18 19C18 17.9 18.9 17 20 17Z" fill="white"/>
+                      <circle cx="12" cy="19" r="1.5" fill="#03AC0E"/>
+                      <circle cx="20" cy="19" r="1.5" fill="#03AC0E"/>
+                    </svg>
+                  </div>
+                  <div class="mp-title-text">
+                    <h3>Tokopedia Official Store</h3>
+                    <span>hallaTheStore Official • Power Merchant PRO</span>
+                  </div>
+                </div>
+              </div>
+
+              <p style="font-size: 0.92rem; color: var(--text-muted); line-height: 1.6;">
+                Belanja produk hallaTheStore di Tokopedia dengan proteksi asuransi pengiriman gratis, cicilan 0% kartu kredit, Bebas Ongkir se-Indonesia, dan poin reward GoPay Coins.
+              </p>
+
+              <div class="mp-card-perks">
+                <div class="perk-item">
+                  <svg class="perk-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  <span>Bebas Ongkir Pengiriman Seluruh Indonesia</span>
+                </div>
+                <div class="perk-item">
+                  <svg class="perk-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  <span>Cashback GoPay Coins hingga 15%</span>
+                </div>
+                <div class="perk-item">
+                  <svg class="perk-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  <span>Cicilan 0% & Jaminan Original 100%</span>
+                </div>
+              </div>
+            </div>
+
+            <a href="https://www.tokopedia.com" target="_blank" rel="noopener noreferrer" class="btn-mp-visit btn-tokopedia-visit">
+              <span>Buka Toko di Tokopedia</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         SECTION: PRODUK UNGGULAN PREVIEW
+         ======================================================================== -->
+    <section class="featured-products-section" id="featured">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">Pilihan Terbaik</span>
+          <h2 class="section-title">Koleksi Terpopuler hallaTheStore</h2>
+          <p class="section-subtitle">
+            Setiap item dirancang dengan material pilihan, fungsionalitas prima, dan harga bersahabat.
+          </p>
+        </div>
+
+        <div class="products-grid">
+
+          <!-- Product Card 1 -->
+          <article class="product-card">
+            <div class="product-image-wrap">
+              <span class="product-badge-float badge-bestseller">Best Seller</span>
+              <svg class="product-thumb-svg" viewBox="0 0 160 140" fill="none">
+                <rect x="30" y="25" width="100" height="90" rx="14" fill="#4f46e5" opacity="0.15"/>
+                <path d="M50 45 C50 35 65 30 80 30 C95 30 110 35 110 45 L115 105 C115 110 110 115 105 115 L55 115 C50 115 45 110 45 105 Z" fill="#4f46e5"/>
+                <rect x="62" y="60" width="36" height="24" rx="4" fill="#818cf8"/>
+                <circle cx="80" cy="40" r="4" fill="#f59e0b"/>
+              </svg>
+            </div>
+            <div class="product-info-wrap">
+              <div>
+                <span class="product-category">Tas & Aksesoris</span>
+                <h3 class="product-name">hTS Urban Stealth Backpack Pro</h3>
+                <div class="product-rating">
+                  <span class="stars">★★★★★</span>
+                  <span>4.9 (420+ Review)</span>
+                </div>
+              </div>
+              <div>
+                <div class="product-price-box">
+                  <span class="p-price">Rp 279.000</span>
+                  <span class="p-old-price">Rp 389.000</span>
+                </div>
+                <div class="product-actions-wrap">
+                  <button type="button" class="btn-detail-link view-detail-btn" data-product-id="1">
+                    <span>Lihat Spesifikasi</span>
+                  </button>
+                  <a href="https://shopee.co.id/shop/986246400" target="_blank" rel="noopener noreferrer" class="btn-icon-order" title="Beli di Shopee">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                      <line x1="3" y1="6" x2="21" y2="6"></line>
+                      <path d="M16 10a4 4 0 0 1-8 0"></path>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product Card 2 -->
+          <article class="product-card">
+            <div class="product-image-wrap">
+              <span class="product-badge-float badge-new">Diskon 33%</span>
+              <svg class="product-thumb-svg" viewBox="0 0 160 140" fill="none">
+                <rect x="30" y="25" width="100" height="90" rx="14" fill="#06b6d4" opacity="0.15"/>
+                <rect x="50" y="45" width="60" height="50" rx="16" fill="#0284c7"/>
+                <circle cx="80" cy="70" r="14" fill="#38bdf8"/>
+                <circle cx="80" cy="70" r="6" fill="#ffffff"/>
+              </svg>
+            </div>
+            <div class="product-info-wrap">
+              <div>
+                <span class="product-category">Audio & Gadget</span>
+                <h3 class="product-name">hTS Wireless Buds Neo (ANC)</h3>
+                <div class="product-rating">
+                  <span class="stars">★★★★★</span>
+                  <span>4.9 (850+ Review)</span>
+                </div>
+              </div>
+              <div>
+                <div class="product-price-box">
+                  <span class="p-price">Rp 299.000</span>
+                  <span class="p-old-price">Rp 450.000</span>
+                </div>
+                <div class="product-actions-wrap">
+                  <button type="button" class="btn-detail-link view-detail-btn" data-product-id="2">
+                    <span>Lihat Spesifikasi</span>
+                  </button>
+                  <a href="https://www.tokopedia.com" target="_blank" rel="noopener noreferrer" class="btn-icon-order" title="Beli di Tokopedia">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                      <line x1="3" y1="6" x2="21" y2="6"></line>
+                      <path d="M16 10a4 4 0 0 1-8 0"></path>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product Card 3 -->
+          <article class="product-card">
+            <div class="product-image-wrap">
+              <span class="product-badge-float badge-bestseller">Top Pick</span>
+              <svg class="product-thumb-svg" viewBox="0 0 160 140" fill="none">
+                <rect x="30" y="25" width="100" height="90" rx="14" fill="#f59e0b" opacity="0.15"/>
+                <rect x="48" y="42" width="64" height="48" rx="8" fill="#d97706"/>
+                <path d="M55 52 H105" stroke="#fef3c7" stroke-width="3" stroke-linecap="round"/>
+                <rect x="90" y="60" width="16" height="12" rx="2" fill="#f59e0b"/>
+              </svg>
+            </div>
+            <div class="product-info-wrap">
+              <div>
+                <span class="product-category">Leather Goods</span>
+                <h3 class="product-name">hTS Minimalist RFID Leather Wallet</h3>
+                <div class="product-rating">
+                  <span class="stars">★★★★★</span>
+                  <span>4.8 (310+ Review)</span>
+                </div>
+              </div>
+              <div>
+                <div class="product-price-box">
+                  <span class="p-price">Rp 149.000</span>
+                  <span class="p-old-price">Rp 199.000</span>
+                </div>
+                <div class="product-actions-wrap">
+                  <button type="button" class="btn-detail-link view-detail-btn" data-product-id="3">
+                    <span>Lihat Spesifikasi</span>
+                  </button>
+                  <a href="https://shopee.co.id/shop/986246400" target="_blank" rel="noopener noreferrer" class="btn-icon-order" title="Beli di Shopee">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                      <line x1="3" y1="6" x2="21" y2="6"></line>
+                      <path d="M16 10a4 4 0 0 1-8 0"></path>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Banner Ke Halaman Baru Rincian Produk -->
+        <div class="view-all-products-banner">
+          <div class="banner-text">
+            <h3>Ingin Melihat Koleksi Lengkap & Filter Kategori?</h3>
+            <p>Buka halaman rincian produk lengkap dengan spesifikasi detail, pencarian interaktif, dan panduan ukuran.</p>
+          </div>
+          <a href="produk.html" class="btn-primary">
+            <span>Buka Halaman Rincian Produk</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         SECTION: KEUNGGULAN (Mengapa Memilih hallaTheStore)
+         ======================================================================== -->
+    <section class="features-section" id="keunggulan">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">Komitmen Kualitas</span>
+          <h2 class="section-title">Mengapa Memilih hallaTheStore?</h2>
+          <p class="section-subtitle">
+            Kepuasan pelanggan adalah prioritas nomor satu kami di setiap transaksi.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-box">
+            <div class="feature-icon-badge">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <h4>Original & Teruji</h4>
+            <p>Setiap produk lolos quality control ketat dan dijamin 100% orisinal dengan garansi penggantian baru.</p>
+          </div>
+
+          <div class="feature-box">
+            <div class="feature-icon-badge">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+            </div>
+            <h4>Kirim di Hari yang Sama</h4>
+            <p>Pesanan sebelum jam 16.00 WIB dikirim langsung pada hari yang sama menggunakan ekspedisi terpercaya.</p>
+          </div>
+
+          <div class="feature-box">
+            <div class="feature-icon-badge">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="5" width="20" height="14" rx="2"></rect>
+                <line x1="2" y1="10" x2="22" y2="10"></line>
+              </svg>
+            </div>
+            <h4>Transaksi Aman Terpercaya</h4>
+            <p>Didukung sistem escrow terpercaya dari Shopee dan Tokopedia sehingga uang Anda 100% aman.</p>
+          </div>
+
+          <div class="feature-box">
+            <div class="feature-icon-badge">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+              </svg>
+            </div>
+            <h4>Layanan Ramah 24/7</h4>
+            <p>Tim admin kami siap menjawab pertanyaan seputar spesifikasi dan konsultasi produk dengan cepat.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================================================
+       MODAL DETAIL PRODUK (Popup Interaktif)
+       ======================================================================== -->
+  <div class="product-modal-backdrop" id="productDetailModal" aria-hidden="true">
+    <div class="product-modal-card">
+      <button class="modal-close-btn" aria-label="Tutup Rincian">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="modal-grid-content">
+        <div class="modal-image-preview">
+          <svg width="180" height="180" viewBox="0 0 160 140" fill="none">
+            <rect x="25" y="20" width="110" height="100" rx="16" fill="#4f46e5" opacity="0.2"/>
+            <circle cx="80" cy="70" r="35" fill="#4f46e5" opacity="0.8"/>
+            <path d="M65 70 L75 80 L95 60" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+
+        <div>
+          <span id="modalProductCategory" style="font-size: 0.78rem; font-weight: 700; color: var(--primary); text-transform: uppercase;">Kategori</span>
+          <h2 id="modalProductTitle" style="font-size: 1.45rem; font-weight: 800; margin: 0.3rem 0 0.5rem;">Judul Produk</h2>
+          
+          <div style="display: flex; align-items: baseline; gap: 0.75rem; margin-bottom: 0.75rem;">
+            <span id="modalProductPrice" style="font-size: 1.5rem; font-weight: 900; color: var(--primary);">Rp 0</span>
+            <span id="modalProductOldPrice" style="font-size: 0.95rem; color: var(--text-light); text-decoration: line-through;">Rp 0</span>
+            <span id="modalProductDiscount" style="font-size: 0.75rem; font-weight: 700; background: rgba(239,68,68,0.15); color: #ef4444; padding: 2px 7px; border-radius: 4px;">Diskon</span>
+          </div>
+
+          <div id="modalProductRating" style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 1rem;">
+            ★★★★★ 4.9
+          </div>
+
+          <p id="modalProductDesc" style="font-size: 0.92rem; color: var(--text-muted); line-height: 1.6; margin-bottom: 1rem;">
+            Deskripsi lengkap produk...
+          </p>
+
+          <h4 style="font-size: 0.92rem; font-weight: 700; margin-bottom: 0.5rem;">Spesifikasi Lengkap:</h4>
+          <div class="specs-list" id="modalProductSpecs">
+            <!-- Diisi secara dinamis oleh JavaScript -->
+          </div>
+
+          <div style="margin-top: 1.5rem; display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem;">
+            <a id="modalShopeeLink" href="https://shopee.co.id/shop/986246400" target="_blank" rel="noopener noreferrer" class="btn-mp-visit btn-shopee-visit">
+              <span>Beli di Shopee</span>
+            </a>
+            <a id="modalTokopediaLink" href="https://www.tokopedia.com" target="_blank" rel="noopener noreferrer" class="btn-mp-visit btn-tokopedia-visit">
+              <span>Beli di Tokopedia</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       FOOTER SEDERHANA LENGKAP DENGAN LOGO SOCIAL MEDIA BERLINK
+       ======================================================================== -->
+  <footer class="main-footer">
+    <div class="footer-container">
+      <div class="footer-top-grid">
+        
+        <!-- Brand Info & Motto -->
+        <div class="footer-brand-info">
+          <div class="brand-link">
+            <div class="hts-logo-badge">hTS</div>
+            <div class="brand-title-group">
+              <span class="brand-name">hallaTheStore</span>
+              <span class="brand-tagline">Modern Lifestyle Store</span>
+            </div>
+          </div>
+          <p class="footer-desc">
+            Menghadirkan kurasi produk gaya hidup dan kebutuhan harian dengan kualitas premium, pengiriman terpercaya, dan pelayanan sepenuh hati.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h5>Navigasi Toko</h5>
+          <div class="footer-links">
+            <a href="index.html">Beranda Utama</a>
+            <a href="produk.html">Rincian & Katalog Produk</a>
+            <a href="#marketplace">Marketplace Resmi</a>
+            <a href="#" class="trigger-download-catalog">Download Brosur/Katalog</a>
+          </div>
+        </div>
+
+        <!-- Social Media Section (Sesuai Permintaan User: Ada Logo & Ada Linknya) -->
+        <div class="footer-col">
+          <h5>Ikuti Social Media Kami</h5>
+          <p style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 0.8rem;">
+            Dapatkan info giveaway, peluncuran produk baru, dan promo diskon terkini:
+          </p>
+          <div class="social-media-group">
+            
+            <!-- Instagram Link & Logo -->
+            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" class="social-link-btn instagram" aria-label="Instagram hallaTheStore">
+              <svg class="social-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+
+            <!-- TikTok Link & Logo -->
+            <a href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer" class="social-link-btn tiktok" aria-label="TikTok hallaTheStore">
+              <svg class="social-icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M19.589 6.686a4.793 4.793 0 0 1-3.77-4.245V2h-3.445v13.672a2.896 2.896 0 0 1-2.901 2.895 2.896 2.896 0 0 1-2.896-2.895 2.896 2.896 0 0 1 2.896-2.896c.38 0 .741.074 1.076.208V9.452a6.34 6.34 0 0 0-1.076-.093C5.977 9.359 3.1 12.235 3.1 15.772c0 3.537 2.877 6.413 6.414 6.413 3.536 0 6.413-2.876 6.413-6.413V8.718a8.214 8.214 0 0 0 4.662 1.43v-3.462h-1z"/>
+              </svg>
+            </a>
+
+            <!-- WhatsApp Link & Logo -->
+            <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" class="social-link-btn whatsapp" aria-label="WhatsApp Customer Care">
+              <svg class="social-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+              </svg>
+            </a>
+
+            <!-- Facebook Link & Logo -->
+            <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" class="social-link-btn facebook" aria-label="Facebook hallaTheStore">
+              <svg class="social-icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+              </svg>
+            </a>
+
+            <!-- YouTube Link & Logo -->
+            <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" class="social-link-btn youtube" aria-label="YouTube Channel">
+              <svg class="social-icon-svg" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+              </svg>
+            </a>
+
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Footer Bottom Copyright & Meta -->
+      <div class="footer-bottom-bar">
+        <div class="footer-copy">
+          &copy; 2026 <strong>hallaTheStore (hTS)</strong>. Seluruh Hak Cipta Dilindungi.
+        </div>
+        <div class="footer-bottom-meta">
+          <span>Otomatis Mode Malam: 18:00 - 06:00</span>
+          <span>•</span>
+          <span>Official Store Shopee & Tokopedia</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
+
